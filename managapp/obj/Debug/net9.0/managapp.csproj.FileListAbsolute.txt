@@ -1,0 +1,14 @@
+/Users/daniilbologan/RiderProjects/managapp/managapp/bin/Debug/net9.0/managapp
+/Users/daniilbologan/RiderProjects/managapp/managapp/bin/Debug/net9.0/managapp.deps.json
+/Users/daniilbologan/RiderProjects/managapp/managapp/bin/Debug/net9.0/managapp.runtimeconfig.json
+/Users/daniilbologan/RiderProjects/managapp/managapp/bin/Debug/net9.0/managapp.dll
+/Users/daniilbologan/RiderProjects/managapp/managapp/bin/Debug/net9.0/managapp.pdb
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.AssemblyInfoInputs.cache
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.AssemblyInfo.cs
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.csproj.CoreCompileInputs.cache
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.dll
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/refint/managapp.dll
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.pdb
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/managapp.genruntimeconfig.cache
+/Users/daniilbologan/RiderProjects/managapp/managapp/obj/Debug/net9.0/ref/managapp.dll
